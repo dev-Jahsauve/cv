@@ -1,0 +1,83 @@
+@keyframes anim1 {
+	from {
+		opacity: 0;
+		transform: scale3d(0.1, 0.1, 0.1) translate3d(0 0px, 1000px, 0px);
+		animation-timing-function: cubic-bezeir(0.55, 0.055,0.675,0.19);
+	}
+	60%{
+		opacity: 1;
+		transform: scale3d(0.475, 0.475, 0.475) translate3d(0px, -60px, 0px);
+		animation-timing-function: cubic-bezier(0.175, 0.885, 0.32,1);
+	}
+}
+
+body{
+	padding: 0px;
+	margin: 0px;
+	font-size: 10pt;
+	font-family: "comic sans ms", verdana, sans-serif;
+}
+
+table td {
+	text-align: center;
+	vertical-align: top;
+	border: 0px;
+	padding: 20px;
+}
+
+.col1{
+	color: white;
+	background-color: darkblue;
+	border-radius: 200px;
+	width: 30%;
+}
+
+h2 {
+	cursor: pointer;
+}
+
+h3, h4, h5, ul {
+	text-align: left;
+} 
+
+h4{
+	font-style: italic;
+}
+
+h5{
+	line-height: 10pt;
+}
+
+p , ul {
+	text-align: justify;
+}
+
+img {
+	background: radial-gradient(lightblue,blue);
+	border: 4px solid white;
+	border-radius: 150px;
+	box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5);
+	animation: anim1 2s infinite ;
+}
+ 
+img:hover {
+	transform: scale(1.2) rotate(-10deg);
+	transition: o.5s all ease-in-out;
+}
+
+/*====Responsive web Design====*/
+
+@media screen and (max-width: 650px){
+	table{
+		text-align: center;
+	}
+
+	.col1, .col2 {
+		display: inline-block;
+		vertical-align: top;
+		width: 90%;
+		min-width: 230px;
+		margin: 5px 0px;
+		border-radius: 0px;
+	}
+}
